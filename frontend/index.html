@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- data-theme="paper"：首屏（含登录界面）默认晨白，避免登录后才换肤造成的闪烁。
+     登录后由 applyTheme(getInitialTheme()) 按账号主题覆盖。 -->
+<html lang="zh-CN" data-theme="paper">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>圣锐AI外贸CRM</title>
+
+  <!-- 样式：src/styles/index.css 用 @import 按原内联 <style> 的出现顺序还原级联优先级 -->
+  <link rel="stylesheet" href="/src/styles/index.css" />
+
+  <!-- 字体走本地 public/fonts，@font-face 定义在 src/styles/09-fonts.css。
+       这里原来是 3 条 fonts.googleapis.com 的外链（其中 1 条是 render-blocking 的样式表），
+       本机实测它独占首屏 2.2 秒（2538ms → 331ms），国内网络只会更差。
+       不做 preload：这三族（Fraunces / Sora / IBM Plex Mono）只有产品或发货视图、
+       开发信展示页在用，登录页和工作台一个元素都不引用，提前拉是白花 91KB。
+       浏览器会在真正用到时再惰性取。 -->
+</head>
+<body>
+  <!--
+    ============================================================================
+    装配清单（唯一权威的页面顺序）。下面每一行 @include 都会被构建期展开成
+    src/ 下对应文件的原文，**顺序 = 页面 DOM 顺序，不要重排**：
+
+      shell/      登录页、侧栏、顶栏、workspace 开关标签
+      views/      按业务域切分，一个文件装同一族的视图（编号即装配顺序）
+      modals/     常驻 DOM 的弹窗（知识库试问/详情、产品、发货）
+      dialogs/    搜客雷达 <dialog>
+      bootstrap/  首屏内联脚本
+
+    视图靠 id 寻址（activateNavView 用 #id），不依赖顺序；但 CSS 级联与
+    首屏时序依赖顺序，所以顺序仍由本清单固定。增删文件必须同步改这张清单，
+    src/self-test.ts 会双向校验（漏引 / 孤儿文件 / 视图 id 重复都会报错）。
+    ============================================================================
+  -->
+  <!-- @include src/shell/10-login.html -->
+  <!-- @include src/shell/20-sidebar.html -->
+  <!-- @include src/shell/25-topbar.html -->
+  <!-- @include src/shell/26-workspace-open.html -->
+  <!-- @include src/views/01-theme.html -->
+  <!-- @include src/views/02-dashboard.html -->
+  <!-- @include src/views/03-auto-flow.html -->
+  <!-- @include src/views/04-lead-finder.html -->
+  <!-- @include src/views/05-ai-agent.html -->
+  <!-- @include src/views/06-integration.html -->
+  <!-- @include src/views/07-exchange.html -->
+  <!-- @include src/views/08-ai-config.html -->
+  <!-- @include src/views/09-maintenance.html -->
+  <!-- @include src/views/10-outreach.html -->
+  <!-- @include src/views/11-whatsapp.html -->
+  <!-- @include src/views/12-leads.html -->
+  <!-- @include src/views/13-customers.html -->
+  <!-- @include src/views/14-mail.html -->
+  <!-- @include src/views/15-pipeline.html -->
+  <!-- @include src/views/16-documents.html -->
+  <!-- @include src/views/17-commission.html -->
+  <!-- @include src/views/18-collaboration.html -->
+  <!-- @include src/views/19-knowledge.html -->
+  <!-- @include src/views/20-tools.html -->
+  <!-- @include src/views/21-partners.html -->
+  <!-- @include src/views/22-library.html -->
+  <!-- @include src/views/23-account.html -->
+  <!-- @include src/modals/10-kb.html -->
+  <!-- @include src/views/24-products.html -->
+  <!-- @include src/modals/20-product.html -->
+  <!-- @include src/views/25-dashboards.html -->
+  <!-- @include src/views/26-orders.html -->
+  <!-- @include src/views/27-shipments.html -->
+  <!-- @include src/views/28-logs.html -->
+  <!-- @include src/views/29-social.html -->
+  <!-- @include src/views/31-auto-reply.html -->
+  <!-- @include src/views/32-ai-compute.html -->
+  <!-- @include src/modals/30-shipment.html -->
+  <!-- @include src/shell/90-shell-close.html -->
+  <!-- @include src/dialogs/prospect-radar.html -->
+  <!-- @include src/bootstrap/bootstrap-script.html -->
+  <script type="module" src="/src/prototype-api.ts"></script>
+</body>
+</html>
