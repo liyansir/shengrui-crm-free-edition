@@ -1,1 +1,178 @@
-Ly8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCi8vIOaKlumfs+W3peS9nOWPsCDCtyDplb/ku7vliqHmiafooYzlmajvvIjkuLLooYzjgIHljZXkvovvvIkKLy8KLy8g5Li65LuA5LmI6KaB5Lu75Yqh5YyW77yaMjAg5p2h5om56YeP56Gu6K6kID0gNDAg5qyh5Liy6KGMIENMSSDosIPnlKgg4omIIDgwfjIwMCDnp5LvvIwKLy8gbmdpbngg6buY6K6kIDYwIOenkuWwseaWre+8jOWJjeerr+S8muW+l+WIsCLor7fmsYLlpLHotKUi5L2G5pyN5Yqh56uv5YW25a6e5Y+R5LqG5LiA5Y2K44CCCi8vIOaJgOS7peaJuemHj+ehruiupOS4juWPkeW4g+mDveWPquiQveW6kyArIOeri+WIu+i/lOWbniB0YXNrSWTvvIznnJ/mraPnmoTmiafooYzlnKjov5nph4zmjpLpmJ/ot5HjgIIKLy8KLy8g5bm25Y+R6KeE5YiZ77ya5YWo5bGA5Y2V5L6L77yM5LiA5qyh5Y+q6LeR5LiA5Liq5Lu75Yqh44CC5LiN5paw5byA57q/56iLIOKAlOKAlCDmsr/nlKjpobnnm64KLy8gIuebkeaOp+exu+WPquiuuOS4gOadoee6v+eoiyLnmoTnoazop4TliJnvvIhDTEkg5pys6Lqr5Lmf5Y+q5pyJ5LiA5Liq55m75b2V5oCB77yJ44CCCi8vCi8vIOi/m+eoi+mHjeWQr+WQjiBydW5uaW5nIOS7u+WKoeS/neaMgSBydW5uaW5n77yM5LiN6Ieq5Yqo6YeN6LeR77ya6YeN5aSN5LiK5LygL+mHjeWkjeWPkeivhOiuugovLyDnmoTku6Pku7fov5zpq5jkuo4i55So5oi355yL5Yiw5LiK5qyh5Lit5pat44CB6Ieq5bex54K56YeN6K+VIuOAggovLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KaW1wb3J0IHsgZ2V0RG91eWluUmVwb3NpdG9yeSB9IGZyb20gIi4vZG91eWluLXJlcG9zaXRvcnkuanMiOwppbXBvcnQgeyBhcHByb3ZlRHJhZnQsIHJ1blB1Ymxpc2gsIHN5bmNDb21tZW50cywgdHlwZSBQdWJsaXNoUGF5bG9hZCB9IGZyb20gIi4vZG91eWluLXNlcnZpY2UuanMiOwppbXBvcnQgdHlwZSB7IERvdXlpbkFjY291bnRSb3csIERvdXlpbkpvYlJvdyB9IGZyb20gIi4vZG91eWluLXR5cGVzLmpzIjsKCmxldCBydW5uZXJQcm9taXNlOiBQcm9taXNlPHZvaWQ+IHwgbnVsbCA9IG51bGw7CgpleHBvcnQgZnVuY3Rpb24gaXNKb2JSdW5uZXJBY3RpdmUoKTogYm9vbGVhbiB7CiAgcmV0dXJuIHJ1bm5lclByb21pc2UgIT09IG51bGw7Cn0KCi8qKiDmnInmlrDku7vliqHml7bosIPkuIDmrKHvvJvnqbrpmJ/liJfml7bmiafooYzlmajoh6rlt7HpgIDlh7rvvIzkuIvmrKHlho3osIPph43mlrDotbcgKi8KZXhwb3J0IGZ1bmN0aW9uIGVuc3VyZUpvYlJ1bm5lcigpOiB2b2lkIHsKICBpZiAocnVubmVyUHJvbWlzZSkgcmV0dXJuOwogIHJ1bm5lclByb21pc2UgPSBsb29wKCkuZmluYWxseSgoKSA9PiB7CiAgICBydW5uZXJQcm9taXNlID0gbnVsbDsKICB9KTsKfQoKYXN5bmMgZnVuY3Rpb24gbG9vcCgpOiBQcm9taXNlPHZvaWQ+IHsKICBjb25zdCByZXBvc2l0b3J5ID0gZ2V0RG91eWluUmVwb3NpdG9yeSgpOwogIGlmICghcmVwb3NpdG9yeSkgcmV0dXJuOwogIGZvciAoOzspIHsKICAgIGxldCBqb2I6IERvdXlpbkpvYlJvdyB8IG51bGwgPSBudWxsOwogICAgdHJ5IHsKICAgICAgam9iID0gYXdhaXQgcmVwb3NpdG9yeS5jbGFpbU5leHRKb2IoKTsKICAgIH0gY2F0Y2ggewogICAgICByZXR1cm47IC8vIOWPlumYn+WIl+Wksei0pe+8iOW6k+i/nuaOpeaKluWKqO+8ie+8mumAgOWHuu+8jOetieS4i+asoeinpuWPkQogICAgfQogICAgaWYgKCFqb2IpIHJldHVybjsKICAgIHRyeSB7CiAgICAgIGF3YWl0IHJ1bkpvYihqb2IpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgYXdhaXQgcmVwb3NpdG9yeQogICAgICAgIC5wYXRjaEpvYihqb2IuaWQsIHsgc3RhdHVzOiAiZmFpbGVkIiwgZXJyb3JUZXh0OiBTdHJpbmcoZXJyb3IpLnNsaWNlKDAsIDUwMCkgfSkKICAgICAgICAuY2F0Y2goKCkgPT4gdW5kZWZpbmVkKTsKICAgIH0KICB9Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlc29sdmVBY2NvdW50KGFjY291bnRJZDogc3RyaW5nKTogUHJvbWlzZTxEb3V5aW5BY2NvdW50Um93IHwgbnVsbD4gewogIGNvbnN0IHJlcG9zaXRvcnkgPSBnZXREb3V5aW5SZXBvc2l0b3J5KCk7CiAgaWYgKCFyZXBvc2l0b3J5KSByZXR1cm4gbnVsbDsKICByZXR1cm4gcmVwb3NpdG9yeS5nZXRBY2NvdW50QnlJZChhY2NvdW50SWQpOwp9Cgphc3luYyBmdW5jdGlvbiBydW5Kb2Ioam9iOiBEb3V5aW5Kb2JSb3cpOiBQcm9taXNlPHZvaWQ+IHsKICBjb25zdCByZXBvc2l0b3J5ID0gZ2V0RG91eWluUmVwb3NpdG9yeSgpOwogIGlmICghcmVwb3NpdG9yeSkgcmV0dXJuOwogIGNvbnN0IGFjY291bnQgPSBhd2FpdCByZXNvbHZlQWNjb3VudChqb2IuYWNjb3VudElkKTsKICBpZiAoIWFjY291bnQpIHsKICAgIGF3YWl0IHJlcG9zaXRvcnkucGF0Y2hKb2Ioam9iLmlkLCB7IHN0YXR1czogImZhaWxlZCIsIGVycm9yVGV4dDogIui0puWPt+W3suiiq+WIoOmZpCIgfSk7CiAgICByZXR1cm47CiAgfQogIGNvbnN0IGNvbnRleHQgPSB7IHJlcG9zaXRvcnksIGFjY291bnQsIHRlYW1JZDogam9iLnRlYW1JZCwgYWN0b3JJZDogam9iLmNyZWF0ZWRCeSB9OwogIGNvbnN0IHBhdGNoID0gKHZhbHVlOiBQYXJhbWV0ZXJzPHR5cGVvZiByZXBvc2l0b3J5LnBhdGNoSm9iPlsxXSkgPT4gcmVwb3NpdG9yeS5wYXRjaEpvYihqb2IuaWQsIHZhbHVlKTsKCiAgaWYgKGpvYi5raW5kID09PSAicHVibGlzaCIpIHsKICAgIGNvbnN0IHJhdyA9IHBhcnNlUGF5bG9hZDxQdWJsaXNoUGF5bG9hZD4oam9iLnBheWxvYWRKc29uKTsKICAgIGlmICghcmF3LmxvY2FsUGF0aCB8fCAhcmF3LnRpdGxlKSB7CiAgICAgIGF3YWl0IHBhdGNoKHsgc3RhdHVzOiAiZmFpbGVkIiwgZXJyb3JUZXh0OiAi5Lu75Yqh5Y+C5pWw57y65aSx77yabG9jYWxQYXRoIC8gdGl0bGUiIH0pOwogICAgICByZXR1cm47CiAgICB9CiAgICBjb25zdCBwYXlsb2FkOiBQdWJsaXNoUGF5bG9hZCA9IHsgLi4ucmF3LCBsb2NhbFBhdGg6IHJhdy5sb2NhbFBhdGgsIHRpdGxlOiByYXcudGl0bGUgfTsKICAgIGNvbnN0IHByZXZpb3VzID0gcGFyc2VQYXlsb2FkPHsgdmlkZW9JZD86IHN0cmluZyB9Pihqb2IucmVzdWx0SnNvbik7CiAgICBjb25zdCByZXN1bHQgPSBhd2FpdCBydW5QdWJsaXNoKGNvbnRleHQsIHBheWxvYWQsIHByZXZpb3VzLCBhc3luYyAodXBkYXRlKSA9PiB7CiAgICAgIGF3YWl0IHBhdGNoKHsgc3RhZ2U6IHVwZGF0ZS5zdGFnZSwgcHJvZ3Jlc3M6IHVwZGF0ZS5wcm9ncmVzcyB9KTsKICAgIH0pOwogICAgYXdhaXQgcGF0Y2goeyBzdGF0dXM6ICJzdWNjZWVkZWQiLCBzdGFnZTogInN1Y2NlZWRlZCIsIHByb2dyZXNzOiAxMDAsIHJlc3VsdEpzb246IEpTT04uc3RyaW5naWZ5KHJlc3VsdCkgfSk7CiAgICByZXR1cm47CiAgfQoKICBpZiAoam9iLmtpbmQgPT09ICJiYXRjaF9yZXBseSIpIHsKICAgIGNvbnN0IHBheWxvYWQgPSBwYXJzZVBheWxvYWQ8eyBpZHM/OiBzdHJpbmdbXSB9Pihqb2IucGF5bG9hZEpzb24pOwogICAgY29uc3QgaWRzID0gQXJyYXkuaXNBcnJheShwYXlsb2FkLmlkcykgPyBwYXlsb2FkLmlkcy5maWx0ZXIoKGlkKTogaWQgaXMgc3RyaW5nID0+IHR5cGVvZiBpZCA9PT0gInN0cmluZyIpIDogW107CiAgICBjb25zdCByZXN1bHRzOiBBcnJheTxSZWNvcmQ8c3RyaW5nLCB1bmtub3duPj4gPSBbXTsKICAgIGxldCBpbmRleCA9IDA7CiAgICBmb3IgKGNvbnN0IGlkIG9mIGlkcykgewogICAgICBpbmRleCArPSAxOwogICAgICB0cnkgewogICAgICAgIGNvbnN0IG91dGNvbWUgPSBhd2FpdCBhcHByb3ZlRHJhZnQoY29udGV4dCwgaWQpOwogICAgICAgIHJlc3VsdHMucHVzaCh7IGlkLCAuLi5vdXRjb21lIH0pOwogICAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgIC8vIOWNleadoeWksei0peS4jeS4reaWreWFtuS9meadoeebrgogICAgICAgIHJlc3VsdHMucHVzaCh7IGlkLCBvazogZmFsc2UsIGNvZGU6ICJleGNlcHRpb24iLCBtZXNzYWdlOiBTdHJpbmcoZXJyb3IpLnNsaWNlKDAsIDMwMCkgfSk7CiAgICAgIH0KICAgICAgYXdhaXQgcGF0Y2goewogICAgICAgIHN0YWdlOiBgc2VudCAke2luZGV4fS8ke2lkcy5sZW5ndGh9YCwKICAgICAgICBwcm9ncmVzczogTWF0aC5taW4oOTksIE1hdGgucm91bmQoKGluZGV4IC8gTWF0aC5tYXgoMSwgaWRzLmxlbmd0aCkpICogMTAwKSksCiAgICAgICAgcmVzdWx0SnNvbjogSlNPTi5zdHJpbmdpZnkoeyBpdGVtczogcmVzdWx0cyB9KQogICAgICB9KTsKICAgIH0KICAgIGNvbnN0IGZhaWxlZCA9IHJlc3VsdHMuZmlsdGVyKChpdGVtKSA9PiBpdGVtLm9rID09PSBmYWxzZSkubGVuZ3RoOwogICAgYXdhaXQgcGF0Y2goewogICAgICBzdGF0dXM6IGZhaWxlZCA9PT0gcmVzdWx0cy5sZW5ndGggJiYgcmVzdWx0cy5sZW5ndGggPiAwID8gImZhaWxlZCIgOiAic3VjY2VlZGVkIiwKICAgICAgc3RhZ2U6ICJzdWNjZWVkZWQiLAogICAgICBwcm9ncmVzczogMTAwLAogICAgICByZXN1bHRKc29uOiBKU09OLnN0cmluZ2lmeSh7IGl0ZW1zOiByZXN1bHRzLCBmYWlsZWQgfSksCiAgICAgIGVycm9yVGV4dDogZmFpbGVkID8gYCR7ZmFpbGVkfSDmnaHlpLHotKXvvIzor6bop4Hnu5PmnpzmmI7nu4ZgIDogIiIKICAgIH0pOwogICAgcmV0dXJuOwogIH0KCiAgaWYgKGpvYi5raW5kID09PSAicmFkYXJfc2NhbiIpIHsKICAgIGNvbnN0IHBheWxvYWQgPSBwYXJzZVBheWxvYWQ8eyB2aWRlb0l0ZW1JZHM/OiBzdHJpbmdbXSB9Pihqb2IucGF5bG9hZEpzb24pOwogICAgY29uc3QgdmlkZW9JdGVtSWRzID0gQXJyYXkuaXNBcnJheShwYXlsb2FkLnZpZGVvSXRlbUlkcykKICAgICAgPyBwYXlsb2FkLnZpZGVvSXRlbUlkcy5maWx0ZXIoKGlkKTogaWQgaXMgc3RyaW5nID0+IHR5cGVvZiBpZCA9PT0gInN0cmluZyIpCiAgICAgIDogW107CiAgICBjb25zdCByZXN1bHRzOiBBcnJheTxSZWNvcmQ8c3RyaW5nLCB1bmtub3duPj4gPSBbXTsKICAgIGxldCBpbmRleCA9IDA7CiAgICBmb3IgKGNvbnN0IGl0ZW1JZCBvZiB2aWRlb0l0ZW1JZHMpIHsKICAgICAgaW5kZXggKz0gMTsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBzeW5jZWQgPSBhd2FpdCBzeW5jQ29tbWVudHMoY29udGV4dCwgaXRlbUlkLCA1MCk7CiAgICAgICAgcmVzdWx0cy5wdXNoKHsgaXRlbUlkLCAuLi5zeW5jZWQgfSk7CiAgICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgcmVzdWx0cy5wdXNoKHsgaXRlbUlkLCBvazogZmFsc2UsIG1lc3NhZ2U6IFN0cmluZyhlcnJvcikuc2xpY2UoMCwgMzAwKSB9KTsKICAgICAgfQogICAgICBhd2FpdCBwYXRjaCh7CiAgICAgICAgc3RhZ2U6IGBzY2FubmVkICR7aW5kZXh9LyR7dmlkZW9JdGVtSWRzLmxlbmd0aH1gLAogICAgICAgIHByb2dyZXNzOiBNYXRoLm1pbig5OSwgTWF0aC5yb3VuZCgoaW5kZXggLyBNYXRoLm1heCgxLCB2aWRlb0l0ZW1JZHMubGVuZ3RoKSkgKiAxMDApKSwKICAgICAgICByZXN1bHRKc29uOiBKU09OLnN0cmluZ2lmeSh7IGl0ZW1zOiByZXN1bHRzIH0pCiAgICAgIH0pOwogICAgfQogICAgYXdhaXQgcGF0Y2goeyBzdGF0dXM6ICJzdWNjZWVkZWQiLCBzdGFnZTogInN1Y2NlZWRlZCIsIHByb2dyZXNzOiAxMDAsIHJlc3VsdEpzb246IEpTT04uc3RyaW5naWZ5KHsgaXRlbXM6IHJlc3VsdHMgfSkgfSk7CiAgICByZXR1cm47CiAgfQoKICBhd2FpdCBwYXRjaCh7IHN0YXR1czogImZhaWxlZCIsIGVycm9yVGV4dDogYOacquefpeS7u+WKoeexu+Wei++8miR7am9iLmtpbmR9YCB9KTsKfQoKZnVuY3Rpb24gcGFyc2VQYXlsb2FkPFQgZXh0ZW5kcyBvYmplY3Q+KHJhdzogc3RyaW5nKTogUGFydGlhbDxUPiB7CiAgaWYgKCFyYXcpIHJldHVybiB7fTsKICB0cnkgewogICAgY29uc3QgcGFyc2VkOiB1bmtub3duID0gSlNPTi5wYXJzZShyYXcpOwogICAgcmV0dXJuIHBhcnNlZCAmJiB0eXBlb2YgcGFyc2VkID09PSAib2JqZWN0IiA/IChwYXJzZWQgYXMgUGFydGlhbDxUPikgOiB7fTsKICB9IGNhdGNoIHsKICAgIHJldHVybiB7fTsKICB9Cn0KCi8qKgogKiDor4TorrrmhI/lm77miZPliIbvvIjnoa7lrprmgKflkK/lj5HlvI/vvInjgIIKICoKICog5Li65LuA5LmI5LiN55So5aSn5qih5Z6L77ya6L+Z5LiA5bGC55qE5Lqn5Ye65Lya6amx5YqoIui9rOe6v+e0oiLvvIzmqKHlnovmvILnp7vkvJrorqnlkIzkuIDmibnor4TorroKICog5LuK5aSp5YikIDgwIOWIhuaYjuWkqeWIpCA0MCDliIbvvIznlKjmiLfkvJrorqTkuLrmlbDmja7mmK/nvJbnmoTjgILlhbPplK7or43lvZLlm6Domb3nhLbnspfns5nvvIwKICog5L2G5Y+v6Kej6YeK44CB5Y+v5aSN5qC444CB6Zu26LCD55So5oiQ5pys77yM5LiU55So5oi35Y+v5Lul6Ieq5bex5pS55YWz6ZSu6K+N6KGo44CCCiAqLwpjb25zdCBQVVJDSEFTRV9TSUdOQUxTID0gWyLlpJrlsJHpkrEiLCAi5Lu35qC8IiwgIuaKpeS7tyIsICLmgI7kuYjkubAiLCAi5oOz5LmwIiwgIumHh+i0rSIsICLmibnlj5EiLCAi5Luj55CGIiwgIue7j+mUgCIsICLogZTns7vmlrnlvI8iLCAi55S16K+dIiwgIuW+ruS/oSIsICLliqDmiJEiXTsKY29uc3QgUVVFU1RJT05fU0lHTkFMUyA9IFsi5oCO5LmIIiwgIuWmguS9lSIsICLog73kuI3og70iLCAi5Y+v5Lul5ZCXIiwgIuivt+mXriIsICLmsYLop6MiLCAi5Yy65YirIiwgIuWTquS4quWlvSIsICLpgInlnosiLCAi5Y+C5pWwIl07CmNvbnN0IENPTVBFVElUT1JfU0lHTkFMUyA9IFsi5oiR5Lus5Lmf5pivIiwgIuWQjOihjCIsICLljoLlrrYiLCAi5Y6C5a6255u06ZSAIiwgIuaIkeS7rOWutiIsICLmnKzlhazlj7giXTsKCmV4cG9ydCBmdW5jdGlvbiBzY29yZUNvbW1lbnRJbnRlbnQodGV4dDogc3RyaW5nKTogeyBzY29yZTogbnVtYmVyOyBsYWJlbDogInB1cmNoYXNlIiB8ICJxdWVzdGlvbiIgfCAiY29tcGV0aXRvciIgfCAiaXJyZWxldmFudCIgfSB7CiAgY29uc3QgdmFsdWUgPSAodGV4dCB8fCAiIikudG9Mb3dlckNhc2UoKTsKICBpZiAoIXZhbHVlLnRyaW0oKSkgcmV0dXJuIHsgc2NvcmU6IDAsIGxhYmVsOiAiaXJyZWxldmFudCIgfTsKICBjb25zdCBwdXJjaGFzZUhpdHMgPSBQVVJDSEFTRV9TSUdOQUxTLmZpbHRlcigoc2lnbmFsKSA9PiB2YWx1ZS5pbmNsdWRlcyhzaWduYWwpKS5sZW5ndGg7CiAgY29uc3QgcXVlc3Rpb25IaXRzID0gUVVFU1RJT05fU0lHTkFMUy5maWx0ZXIoKHNpZ25hbCkgPT4gdmFsdWUuaW5jbHVkZXMoc2lnbmFsKSkubGVuZ3RoOwogIGNvbnN0IGNvbXBldGl0b3JIaXRzID0gQ09NUEVUSVRPUl9TSUdOQUxTLmZpbHRlcigoc2lnbmFsKSA9PiB2YWx1ZS5pbmNsdWRlcyhzaWduYWwpKS5sZW5ndGg7CgogIGlmIChwdXJjaGFzZUhpdHMgPj0gMikgcmV0dXJuIHsgc2NvcmU6IDkyLCBsYWJlbDogInB1cmNoYXNlIiB9OwogIGlmIChwdXJjaGFzZUhpdHMgPT09IDEpIHJldHVybiB7IHNjb3JlOiA3OCwgbGFiZWw6ICJwdXJjaGFzZSIgfTsKICBpZiAocXVlc3Rpb25IaXRzID49IDIpIHJldHVybiB7IHNjb3JlOiA2MiwgbGFiZWw6ICJxdWVzdGlvbiIgfTsKICBpZiAocXVlc3Rpb25IaXRzID09PSAxKSByZXR1cm4geyBzY29yZTogNDUsIGxhYmVsOiAicXVlc3Rpb24iIH07CiAgaWYgKGNvbXBldGl0b3JIaXRzID49IDEpIHJldHVybiB7IHNjb3JlOiAyMCwgbGFiZWw6ICJjb21wZXRpdG9yIiB9OwogIHJldHVybiB7IHNjb3JlOiAxMCwgbGFiZWw6ICJpcnJlbGV2YW50IiB9Owp9Cg==
+// ---------------------------------------------------------------------------
+// 抖音工作台 · 长任务执行器（串行、单例）
+//
+// 为什么要任务化：20 条批量确认 = 40 次串行 CLI 调用 ≈ 80~200 秒，
+// nginx 默认 60 秒就断，前端会得到"请求失败"但服务端其实发了一半。
+// 所以批量确认与发布都只落库 + 立刻返回 taskId，真正的执行在这里排队跑。
+//
+// 并发规则：全局单例，一次只跑一个任务。不新开线程 —— 沿用项目
+// "监控类只许一条线程"的硬规则（CLI 本身也只有一个登录态）。
+//
+// 进程重启后 running 任务保持 running，不自动重跑：重复上传/重复发评论
+// 的代价远高于"用户看到上次中断、自己点重试"。
+// ---------------------------------------------------------------------------
+import { getDouyinRepository } from "./douyin-repository.js";
+import { approveDraft, runPublish, syncComments, type PublishPayload } from "./douyin-service.js";
+import type { DouyinAccountRow, DouyinJobRow } from "./douyin-types.js";
+
+let runnerPromise: Promise<void> | null = null;
+
+export function isJobRunnerActive(): boolean {
+  return runnerPromise !== null;
+}
+
+/** 有新任务时调一次；空队列时执行器自己退出，下次再调重新起 */
+export function ensureJobRunner(): void {
+  if (runnerPromise) return;
+  runnerPromise = loop().finally(() => {
+    runnerPromise = null;
+  });
+}
+
+async function loop(): Promise<void> {
+  const repository = getDouyinRepository();
+  if (!repository) return;
+  for (;;) {
+    let job: DouyinJobRow | null = null;
+    try {
+      job = await repository.claimNextJob();
+    } catch {
+      return; // 取队列失败（库连接抖动）：退出，等下次触发
+    }
+    if (!job) return;
+    try {
+      await runJob(job);
+    } catch (error) {
+      await repository
+        .patchJob(job.id, { status: "failed", errorText: String(error).slice(0, 500) })
+        .catch(() => undefined);
+    }
+  }
+}
+
+async function resolveAccount(accountId: string): Promise<DouyinAccountRow | null> {
+  const repository = getDouyinRepository();
+  if (!repository) return null;
+  return repository.getAccountById(accountId);
+}
+
+async function runJob(job: DouyinJobRow): Promise<void> {
+  const repository = getDouyinRepository();
+  if (!repository) return;
+  const account = await resolveAccount(job.accountId);
+  if (!account) {
+    await repository.patchJob(job.id, { status: "failed", errorText: "账号已被删除" });
+    return;
+  }
+  const context = { repository, account, teamId: job.teamId, actorId: job.createdBy };
+  const patch = (value: Parameters<typeof repository.patchJob>[1]) => repository.patchJob(job.id, value);
+
+  if (job.kind === "publish") {
+    const raw = parsePayload<PublishPayload>(job.payloadJson);
+    if (!raw.localPath || !raw.title) {
+      await patch({ status: "failed", errorText: "任务参数缺失：localPath / title" });
+      return;
+    }
+    const payload: PublishPayload = { ...raw, localPath: raw.localPath, title: raw.title };
+    const previous = parsePayload<{ videoId?: string }>(job.resultJson);
+    const result = await runPublish(context, payload, previous, async (update) => {
+      await patch({ stage: update.stage, progress: update.progress });
+    });
+    await patch({ status: "succeeded", stage: "succeeded", progress: 100, resultJson: JSON.stringify(result) });
+    return;
+  }
+
+  if (job.kind === "batch_reply") {
+    const payload = parsePayload<{ ids?: string[] }>(job.payloadJson);
+    const ids = Array.isArray(payload.ids) ? payload.ids.filter((id): id is string => typeof id === "string") : [];
+    const results: Array<Record<string, unknown>> = [];
+    let index = 0;
+    for (const id of ids) {
+      index += 1;
+      try {
+        const outcome = await approveDraft(context, id);
+        results.push({ id, ...outcome });
+      } catch (error) {
+        // 单条失败不中断其余条目
+        results.push({ id, ok: false, code: "exception", message: String(error).slice(0, 300) });
+      }
+      await patch({
+        stage: `sent ${index}/${ids.length}`,
+        progress: Math.min(99, Math.round((index / Math.max(1, ids.length)) * 100)),
+        resultJson: JSON.stringify({ items: results })
+      });
+    }
+    const failed = results.filter((item) => item.ok === false).length;
+    await patch({
+      status: failed === results.length && results.length > 0 ? "failed" : "succeeded",
+      stage: "succeeded",
+      progress: 100,
+      resultJson: JSON.stringify({ items: results, failed }),
+      errorText: failed ? `${failed} 条失败，详见结果明细` : ""
+    });
+    return;
+  }
+
+  if (job.kind === "radar_scan") {
+    const payload = parsePayload<{ videoItemIds?: string[] }>(job.payloadJson);
+    const videoItemIds = Array.isArray(payload.videoItemIds)
+      ? payload.videoItemIds.filter((id): id is string => typeof id === "string")
+      : [];
+    const results: Array<Record<string, unknown>> = [];
+    let index = 0;
+    for (const itemId of videoItemIds) {
+      index += 1;
+      try {
+        const synced = await syncComments(context, itemId, 50);
+        results.push({ itemId, ...synced });
+      } catch (error) {
+        results.push({ itemId, ok: false, message: String(error).slice(0, 300) });
+      }
+      await patch({
+        stage: `scanned ${index}/${videoItemIds.length}`,
+        progress: Math.min(99, Math.round((index / Math.max(1, videoItemIds.length)) * 100)),
+        resultJson: JSON.stringify({ items: results })
+      });
+    }
+    await patch({ status: "succeeded", stage: "succeeded", progress: 100, resultJson: JSON.stringify({ items: results }) });
+    return;
+  }
+
+  await patch({ status: "failed", errorText: `未知任务类型：${job.kind}` });
+}
+
+function parsePayload<T extends object>(raw: string): Partial<T> {
+  if (!raw) return {};
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? (parsed as Partial<T>) : {};
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * 评论意图打分（确定性启发式）。
+ *
+ * 为什么不用大模型：这一层的产出会驱动"转线索"，模型漂移会让同一批评论
+ * 今天判 80 分明天判 40 分，用户会认为数据是编的。关键词归因虽然粗糙，
+ * 但可解释、可复核、零调用成本，且用户可以自己改关键词表。
+ */
+const PURCHASE_SIGNALS = ["多少钱", "价格", "报价", "怎么买", "想买", "采购", "批发", "代理", "经销", "联系方式", "电话", "微信", "加我"];
+const QUESTION_SIGNALS = ["怎么", "如何", "能不能", "可以吗", "请问", "求解", "区别", "哪个好", "选型", "参数"];
+const COMPETITOR_SIGNALS = ["我们也是", "同行", "厂家", "厂家直销", "我们家", "本公司"];
+
+export function scoreCommentIntent(text: string): { score: number; label: "purchase" | "question" | "competitor" | "irrelevant" } {
+  const value = (text || "").toLowerCase();
+  if (!value.trim()) return { score: 0, label: "irrelevant" };
+  const purchaseHits = PURCHASE_SIGNALS.filter((signal) => value.includes(signal)).length;
+  const questionHits = QUESTION_SIGNALS.filter((signal) => value.includes(signal)).length;
+  const competitorHits = COMPETITOR_SIGNALS.filter((signal) => value.includes(signal)).length;
+
+  if (purchaseHits >= 2) return { score: 92, label: "purchase" };
+  if (purchaseHits === 1) return { score: 78, label: "purchase" };
+  if (questionHits >= 2) return { score: 62, label: "question" };
+  if (questionHits === 1) return { score: 45, label: "question" };
+  if (competitorHits >= 1) return { score: 20, label: "competitor" };
+  return { score: 10, label: "irrelevant" };
+}
