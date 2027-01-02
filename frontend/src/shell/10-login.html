@@ -61,7 +61,7 @@
         <span class="sr-lp-brand-text"><strong>圣锐AI外贸CRM</strong><span>SHENGRUI AI CRM</span></span>
       </div>
       <nav class="sr-lp-nav" aria-label="门面导航">
-        <a class="sr-lp-nav-link" href="https://github.com/liyansir/shengrui-crm-free-edition/releases" target="_blank" rel="noopener noreferrer">免费版下载</a>
+        <button type="button" class="sr-lp-nav-link" data-sr-download>资源下载</button>
         <button type="button" class="sr-lp-nav-link" data-sr-contact>部署服务</button>
         <a class="sr-lp-nav-link" href="https://github.com/liyansir/shengrui-crm-free-edition" target="_blank" rel="noopener noreferrer">GitHub 开源</a>
         <button type="button" class="sr-lp-nav-link sr-lp-nav-vip" data-sr-vip>VIP 社群</button>
@@ -79,7 +79,7 @@
           <div class="sr-lp-stat tone-c"><strong>AI 协作</strong><span>搜客 · 背调 · 开发信</span></div>
         </div>
         <div class="sr-lp-cta">
-          <a class="sr-lp-btn-primary" href="https://github.com/liyansir/shengrui-crm-free-edition/releases" target="_blank" rel="noopener noreferrer">下载免费版 ↓</a>
+          <button type="button" class="sr-lp-btn-primary" data-sr-download>下载免费版 ↓</button>
           <button type="button" class="sr-lp-btn-ghost" data-sr-contact>企业部署服务</button>
         </div>
       </div>
@@ -137,20 +137,20 @@
         <button type="button" class="sr-lp-vip-close" data-sr-vip-close aria-label="关闭">&times;</button>
         <div class="sr-lp-vip-head">
           <h3 class="sr-lp-vip-title">VIP 社群</h3>
-          <p class="sr-lp-vip-tagline">汽配外贸 + AI 获客，实战派的圈子</p>
+          <p class="sr-lp-vip-tagline">免费版技术支持 · 外贸 AI 实战，不分行业</p>
         </div>
         <div class="sr-lp-vip-cards">
           <div class="sr-lp-vip-card">
-            <div class="sr-lp-vip-card-top"><span class="sr-lp-vip-num">01</span><strong>免费版装机答疑</strong></div>
-            <p>免费版安装、使用卡点，群里直接问，定期集中答疑</p>
+            <div class="sr-lp-vip-card-top"><span class="sr-lp-vip-num">01</span><strong>免费版技术支持</strong></div>
+            <p>安装部署、API 配置、用不顺手的地方，群里直接问，集中答疑</p>
           </div>
           <div class="sr-lp-vip-card">
-            <div class="sr-lp-vip-card-top"><span class="sr-lp-vip-num">02</span><strong>汽配外贸实战分享</strong></div>
-            <p>开发信、报价、跟单的真实打法拆解，不讲空理论</p>
+            <div class="sr-lp-vip-card-top"><span class="sr-lp-vip-num">02</span><strong>AI 工具答疑</strong></div>
+            <p>模型接入、额度与报错、自动化流程，实际问题实际拆</p>
           </div>
           <div class="sr-lp-vip-card">
-            <div class="sr-lp-vip-card-top"><span class="sr-lp-vip-num">03</span><strong>AI 获客打法拆解</strong></div>
-            <p>搜客、背调、触达全流程演示回放，含配套资料</p>
+            <div class="sr-lp-vip-card-top"><span class="sr-lp-vip-num">03</span><strong>外贸实战分享</strong></div>
+            <p>搜客、开发信、独立站的真实打法，不讲空理论</p>
           </div>
         </div>
         <div class="sr-lp-vip-table-wrap">
@@ -166,16 +166,16 @@
                 <td><span class="sr-lp-vip-pill primary">预约直播</span></td>
               </tr>
               <tr>
-                <td><span class="sr-lp-vip-tag teal">实战资料</span></td>
-                <td class="sr-lp-vip-content">汽配开发信模板包（英 / 俄 / 西语）</td>
-                <td>模板文件</td>
-                <td><span class="sr-lp-vip-pill">VIP 专属领取</span></td>
+                <td><span class="sr-lp-vip-tag teal">技术文档</span></td>
+                <td class="sr-lp-vip-content">免费版安装部署全流程图文指南</td>
+                <td>图文文档</td>
+                <td><span class="sr-lp-vip-pill">群内领取</span></td>
               </tr>
               <tr>
-                <td><span class="sr-lp-vip-tag violet">选品资料</span></td>
-                <td class="sr-lp-vip-content">滤清器热销 OE 清单（奇瑞 / 哈弗 / 吉利 / 长安）</td>
-                <td>清单文件</td>
-                <td><span class="sr-lp-vip-pill">VIP 专属领取</span></td>
+                <td><span class="sr-lp-vip-tag violet">模型配置</span></td>
+                <td class="sr-lp-vip-content">AI 模型接入答疑（额度、报错、选型）</td>
+                <td>群内答疑</td>
+                <td><span class="sr-lp-vip-pill">群内领取</span></td>
               </tr>
               <tr>
                 <td><span class="sr-lp-vip-tag gold">演示回放</span></td>
@@ -192,18 +192,76 @@
             </tbody>
           </table>
         </div>
-        <div class="sr-lp-vip-join">
-          <img src="/shengrui-wechat-qr.jpg" alt="圣锐 Ai 微信二维码">
+        <div class="sr-lp-vip-join" id="srVipQrPanel" hidden>
+          <img src="/shengrui-wechat-qr-code.jpg" alt="圣锐 Ai 微信二维码">
           <div class="sr-lp-vip-join-text">
             <p class="sr-lp-vip-join-hint">扫码添加微信 · 备注「VIP」</p>
             <p class="sr-lp-vip-price">入群 <strong>99</strong></p>
           </div>
         </div>
         <div class="sr-lp-vip-foot">
-          <span class="sr-lp-vip-foot-note">汽配外贸 + AI 获客，实战派的圈子</span>
+          <span class="sr-lp-vip-foot-note">外贸 + AI 工具，技术支持实战群</span>
           <div class="sr-lp-vip-foot-actions">
-            <button type="button" class="sr-lp-vip-btn-primary" data-sr-vip-join>扫码加入 VIP</button>
+            <button type="button" class="sr-lp-vip-btn-primary" data-sr-vip-join aria-expanded="false" aria-controls="srVipQrPanel">扫码加入 VIP</button>
             <button type="button" class="sr-lp-vip-btn-ghost" data-sr-vip-close>关闭</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 资源下载弹窗：纯展示，接线在页尾展示脚本；默认 hidden。提取码不写页面：抖音评论区留言回复（老板 2027-01-02 定，学作者模式） -->
+    <div class="sr-lp-vip-modal" id="srDlModal" hidden role="dialog" aria-modal="true" aria-label="资源下载">
+      <div class="sr-lp-vip-backdrop" data-sr-dl-close></div>
+      <div class="sr-lp-vip-dialog">
+        <button type="button" class="sr-lp-vip-close" data-sr-dl-close aria-label="关闭">&times;</button>
+        <div class="sr-lp-vip-head">
+          <h3 class="sr-lp-vip-title">资源下载</h3>
+          <p class="sr-lp-vip-tagline">百度网盘资料 + 对应抖音作品，点开即可查看</p>
+        </div>
+        <p class="sr-lp-dl-note">去抖音主页作品留言即可获取提取码。</p>
+        <div class="sr-lp-vip-table-wrap">
+          <table class="sr-lp-vip-table sr-lp-dl-table">
+            <thead>
+              <tr><th>资源名</th><th>下载链接</th><th>提取码</th><th>对应抖音作品</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="sr-lp-vip-content">Windows 安装包 · 圣锐AI外贸CRM 免费版</td>
+                <td><a class="sr-lp-dl-link" href="https://lp.letian8800.ccwu.cc/dl" target="_blank" rel="noopener noreferrer">打开百度网盘</a></td>
+                <td>抖音评论区留言会回复</td>
+                <td><a class="sr-lp-dl-link" href="https://www.douyin.com/user/MS4wLjABAAAAeqBYlJsXLpgzXTPJ6S8i9d9Ps_OYABXAhJzpwoMvLYoplgFsGj09v3urIuX0mlSn" target="_blank" rel="noopener noreferrer">查看抖音作品</a></td>
+              </tr>
+              <tr>
+                <td class="sr-lp-vip-content">外贸搜客提示词模板</td>
+                <td><a class="sr-lp-dl-link" href="https://github.com/liyansir/shengrui-crm-free-edition/blob/main/%E5%85%8D%E8%B4%B9%E8%B5%84%E6%96%99/%E5%A4%96%E8%B4%B8%E6%90%9C%E5%AE%A2%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%A8%A1%E6%9D%BF.md" target="_blank" rel="noopener noreferrer">打开 GitHub</a></td>
+                <td>无需提取码</td>
+                <td><a class="sr-lp-dl-link" href="https://www.douyin.com/user/MS4wLjABAAAAeqBYlJsXLpgzXTPJ6S8i9d9Ps_OYABXAhJzpwoMvLYoplgFsGj09v3urIuX0mlSn" target="_blank" rel="noopener noreferrer">查看抖音作品</a></td>
+              </tr>
+              <tr>
+                <td class="sr-lp-vip-content">外贸开发信模板包</td>
+                <td><a class="sr-lp-dl-link" href="https://github.com/liyansir/shengrui-crm-free-edition/blob/main/%E5%85%8D%E8%B4%B9%E8%B5%84%E6%96%99/%E5%A4%96%E8%B4%B8%E5%BC%80%E5%8F%91%E4%BF%A1%E6%A8%A1%E6%9D%BF%E5%8C%85.md" target="_blank" rel="noopener noreferrer">打开 GitHub</a></td>
+                <td>无需提取码</td>
+                <td><a class="sr-lp-dl-link" href="https://www.douyin.com/user/MS4wLjABAAAAeqBYlJsXLpgzXTPJ6S8i9d9Ps_OYABXAhJzpwoMvLYoplgFsGj09v3urIuX0mlSn" target="_blank" rel="noopener noreferrer">查看抖音作品</a></td>
+              </tr>
+              <tr>
+                <td class="sr-lp-vip-content">免费 AI 模型接入清单</td>
+                <td><a class="sr-lp-dl-link" href="https://github.com/liyansir/shengrui-crm-free-edition/blob/main/%E5%85%8D%E8%B4%B9%E8%B5%84%E6%96%99/%E5%85%8D%E8%B4%B9AI%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%85%A5%E6%B8%85%E5%8D%95.md" target="_blank" rel="noopener noreferrer">打开 GitHub</a></td>
+                <td>无需提取码</td>
+                <td><a class="sr-lp-dl-link" href="https://www.douyin.com/user/MS4wLjABAAAAeqBYlJsXLpgzXTPJ6S8i9d9Ps_OYABXAhJzpwoMvLYoplgFsGj09v3urIuX0mlSn" target="_blank" rel="noopener noreferrer">查看抖音作品</a></td>
+              </tr>
+              <tr>
+                <td class="sr-lp-vip-content">客户上手指南 · 产品导入模板</td>
+                <td><a class="sr-lp-dl-link" href="https://github.com/liyansir/shengrui-crm-free-edition" target="_blank" rel="noopener noreferrer">打开 GitHub</a></td>
+                <td>无需提取码</td>
+                <td><a class="sr-lp-dl-link" href="https://www.douyin.com/user/MS4wLjABAAAAeqBYlJsXLpgzXTPJ6S8i9d9Ps_OYABXAhJzpwoMvLYoplgFsGj09v3urIuX0mlSn" target="_blank" rel="noopener noreferrer">查看抖音作品</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="sr-lp-vip-foot">
+          <span class="sr-lp-vip-foot-note">资料配套抖音作品讲解</span>
+          <div class="sr-lp-vip-foot-actions">
+            <button type="button" class="sr-lp-vip-btn-ghost" data-sr-dl-close>关闭</button>
           </div>
         </div>
       </div>
@@ -227,25 +285,49 @@
           });
         });
         // VIP 社群弹窗：顶栏入口打开；× / 遮罩 / Esc / 「关闭」关；
-        // 「扫码加入 VIP」先关本弹窗，再转发 #loginContactEntry 打开原二维码大图弹窗。
+        // 「扫码加入 VIP」在弹窗内展开/收起二维码区（#srVipQrPanel，默认折叠），关弹窗时复位为折叠。
         var vipModal = document.getElementById("srVipModal");
         if (vipModal) {
+          var vipQrPanel = document.getElementById("srVipQrPanel");
+          var vipJoin = vipModal.querySelector("[data-sr-vip-join]");
+          var resetVipQr = function () {
+            if (vipQrPanel) vipQrPanel.hidden = true;
+            if (vipJoin) {
+              vipJoin.textContent = "扫码加入 VIP";
+              vipJoin.setAttribute("aria-expanded", "false");
+            }
+          };
           var openVip = function () { vipModal.hidden = false; };
-          var closeVip = function () { vipModal.hidden = true; };
+          var closeVip = function () { vipModal.hidden = true; resetVipQr(); };
           root.querySelectorAll("[data-sr-vip]").forEach(function (el) {
             el.addEventListener("click", openVip);
           });
           vipModal.querySelectorAll("[data-sr-vip-close]").forEach(function (el) {
             el.addEventListener("click", closeVip);
           });
-          var vipJoin = vipModal.querySelector("[data-sr-vip-join]");
-          if (vipJoin) vipJoin.addEventListener("click", function () {
-            closeVip();
-            var entry = document.getElementById("loginContactEntry");
-            if (entry) entry.click();
+          if (vipJoin && vipQrPanel) vipJoin.addEventListener("click", function () {
+            var willOpen = vipQrPanel.hidden;
+            vipQrPanel.hidden = !willOpen;
+            vipJoin.textContent = willOpen ? "收起二维码" : "扫码加入 VIP";
+            vipJoin.setAttribute("aria-expanded", willOpen ? "true" : "false");
           });
           document.addEventListener("keydown", function (e) {
             if ((e.key === "Escape" || e.key === "Esc") && !vipModal.hidden) closeVip();
+          });
+        }
+        // 资源下载弹窗：顶栏「资源下载」与 Hero「下载免费版」打开；× / 遮罩 / Esc / 「关闭」关。
+        var dlModal = document.getElementById("srDlModal");
+        if (dlModal) {
+          var openDl = function () { dlModal.hidden = false; };
+          var closeDl = function () { dlModal.hidden = true; };
+          root.querySelectorAll("[data-sr-download]").forEach(function (el) {
+            el.addEventListener("click", openDl);
+          });
+          dlModal.querySelectorAll("[data-sr-dl-close]").forEach(function (el) {
+            el.addEventListener("click", closeDl);
+          });
+          document.addEventListener("keydown", function (e) {
+            if ((e.key === "Escape" || e.key === "Esc") && !dlModal.hidden) closeDl();
           });
         }
         // 二维码弹窗：入口按钮打开；[data-qr-close] / Esc 关闭（与旧版 wireLoginQrModal 行为一致）。
